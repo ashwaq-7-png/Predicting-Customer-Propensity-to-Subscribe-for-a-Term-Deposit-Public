@@ -1,8 +1,8 @@
 # 📊 Predicting Customer Propensity to Subscribe for a Term Deposit
 
-*Username:* RiyazShaik27 <br>
-*Name:* Shaik Riyaz <br>
-*Email:* shaikriyaz11011@gmail.com <br>
+*Username:* ashwaq-7-png <br>
+*Name:* Ashwaq shaik <br>
+*Email:* ashwaqshaik1511@gmail.com <br>
 *Repository:* Predicting-Customer-Propensity <br>
 
 ---
